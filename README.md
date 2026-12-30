@@ -12,3 +12,4 @@
 - Add photos to /public and set their paths in src/lib/data.ts.
 - Set the real Instagram and Maps links there; update business hours in components/Sections.tsx.
 - Confirm prices; replace sample testimonials only with real, permitted reviews.
+update 
